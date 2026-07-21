@@ -12,7 +12,9 @@ tamSerp = 5             #Tamaño inicial de la serpiente
 bordes = [(0,x) for x in range(grillaTam)] + [(x,0) for x in range(grillaTam)] + [(grillaTam,x) for x in range(grillaTam)] + [(x,grillaTam) for x in range(grillaTam)]
 tecla_presionada = 's'              #Tecla presionada comienza para abajo
 teclasValidas = ['w','a','s','d','up','left','right','down']   #Teclas validas que puede tomar el juego
+
 sprites = ["#","+","S","H","·"]
+#el orden de estos es: borde,manzana,cuerpo,cabeza,espacio
 esASCII = False
 
 if((input("¿Quieres personalizado? \nY/N  ")).upper() == "Y"):
